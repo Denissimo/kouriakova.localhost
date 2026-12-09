@@ -11,7 +11,7 @@ services:
       traefik.enable: "true"
       traefik.http.services.kouriakova_nginx-80.loadbalancer.server.port: "80"
       traefik.http.routers.kouriakova_nginx.entrypoints: "web"
-      traefik.http.routers.kouriakova_nginx.rule: "Host(`kouriakova.localhost`)"
+      traefik.http.routers.kouriakova_nginx.rule: "Host(`kouriakova.localhost`) || Host(`kouriakova.185.70.184.177.nip.io`)"
     container_name: kouriakova_nginx
     hostname: kouriakova_nginx
     # используем последний стабильный образ nginx
